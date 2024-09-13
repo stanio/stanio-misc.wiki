@@ -3,7 +3,7 @@
 Yet another mouse cursor generator...
 
 ```
-USAGE: mousegen [<project-path>] OPTIONS
+USAGE: mousegen render [<project-path>] OPTIONS
 
 OPTIONS: [--source <svg-dir>]... [--name <theme-name>]... [--build-dir <dir>]
          [--animations <animations.json>]
@@ -182,13 +182,13 @@ names specifying an empty-mapping file:
 ```
 
 ```
-> mousegen --windows=cursors=all-cursors.json
+> mousegen render --windows-cursors=all-cursors.json
 ```
 
 One may still apply a process filter using:
 
 ```
-    --windows=cursors=all-cursors.json -f left_tee
+    --windows-cursors=all-cursors.json -f left_tee
 ```
 
 Without the `all-cursors.json` (empty) mapping, or `--all-cursors` option,
@@ -197,14 +197,14 @@ Without the `all-cursors.json` (empty) mapping, or `--all-cursors` option,
 
 ## Examples
 
-    mousegen --source svg --name FooBar --windows-cursors
+    mousegen render --source svg --name FooBar --windows-cursors
 
-    mousegen --source svg --name FooBar --linux-cursors
+    mousegen render --source svg --name FooBar --linux-cursors
 
-    mousegen --source svg --name FooBar -r 32,48,64 # bitmaps
+    mousegen render --source svg --name FooBar -r 32,48,64 # bitmaps
 
-    mousegen --source svg --name FooBar --linux-cursors --color White,Black
+    mousegen render --source svg --name FooBar --linux-cursors --color White,Black
 
-    mousegen --linux-cursors -t Bibata-Modern-Ice
+    mousegen render --linux-cursors -t Bibata-Modern-Ice
 
-    mousegen --windows-cursors -f left_ptr_watch
+    mousegen render --windows-cursors -f left_ptr_watch
